@@ -1,4 +1,5 @@
-## Hi there 👋
+### Welcome to my GitHub profile!
+[![Codwears badge](https://www.codewars.com/users/aibolat_dev/badges/small)](https://www.codewars.com/users/aibolat_dev)
 
 <!--
 **AibolatIman93/AibolatIman93** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
